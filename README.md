@@ -15,6 +15,7 @@ Python and Thrift.
 | Project | What it is |
 | --- | --- |
 | Urban Quest backend | Supabase backend for an activity-based social app for London (co-founder, in development): 16-table Postgres schema with row-level security, tested with pgTAP. Private repo |
+| Urban Quest app | Expo/React Native app: built most of it, including group chat, profiles, onboarding and filters that block contact details in chat; grew its Playwright e2e suite from 38 to 84 tests. Private repo |
 | [Urban Quest waitlist](https://urbanquest-waitlist.vercel.app) | Next.js 16 waitlist site for Urban Quest. Private repo |
 | EcoLoop ([frontend](https://github.com/NotYael/iot-frontend), [backend](https://github.com/NotYael/iot-backend)) | React and Express.js/PostgreSQL web app for a smart recycling station, with OpenAI-powered bottle recognition |
 
